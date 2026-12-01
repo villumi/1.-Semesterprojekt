@@ -9,9 +9,7 @@ class Game {
     Console.Clear();
     Console.WriteLine("Velkommen til Klima GO-GETTERS!");
     Console.WriteLine("Her er kommandoerne:");
-    Console.WriteLine(" - exit  Lukker for programmet");
-    Console.WriteLine(" - quit  Lukker for programmet");
-    Console.WriteLine(" - bye   Lukker for programmet");
+    Console.WriteLine(" - luk  Lukker for programmet");
     Console.WriteLine(" - gå 'rum navn'  Følger en udgang");
     Console.WriteLine(" - 1, 2, 3   For at tage et valg");
     Console.WriteLine(" - hjælp     Viser denne besked");
@@ -62,9 +60,7 @@ class Game {
           }
       } else {
       switch (command) {
-        case "exit":
-        case "quit":
-        case "bye":
+        case "luk":
           context.MakeDone();
           break;
         case "gå":
@@ -85,9 +81,7 @@ class Game {
           break;
         case "hjælp":
             Console.WriteLine("Her er kommandoerne:");
-            Console.WriteLine(" - exit  Lukker for programmet");
-            Console.WriteLine(" - quit  Lukker for programmet");
-            Console.WriteLine(" - bye   Lukker for programmet");
+            Console.WriteLine(" - luk  Lukker for programmet");
             Console.WriteLine(" - gå 'rum navn'  Følger en udgang");
             Console.WriteLine(" - 1, 2, 3   For at tage et valg");
             Console.WriteLine(" - hjælp     Viser denne besked");

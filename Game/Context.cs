@@ -30,7 +30,7 @@ class Context {
   public void Transition (string direction) {
     Space next = current.FollowEdge(direction);
     if (next==null) {
-      Console.WriteLine("You are confused, and walk in a circle looking for '"+direction+"'. In the end you give up 😩");
+      Console.WriteLine("Du er forvirret og går rundt i en cirkel, mens du leder efter '"+direction+"'. Til sidst giver du op. 😩");
     } else {
       Console.Clear();
       current.Goodbye();
@@ -45,19 +45,19 @@ class Context {
     {
         Dictionary<Space, string> stickyNoteItems = new()
         {
-            { rooms[3], "Gå på arbejde" },
+            { rooms[3], "Tag på arbejde" },
             { rooms[1], "Fiks varmen" },
             { rooms[2], "Slå grasset" },
-            { rooms[6], "Køb ind" },
+            { rooms[6], "Køb tøj" },
             { rooms[5], "Køb madvare" },
-            { rooms[4], "Planlæg arbejds" },
+            { rooms[4], "Planlæg Rejse" },
             { rooms[0], "Spis frokost" }
         };
     
         int previousLeft = Console.CursorLeft;
         int previousTop = Console.CursorTop;
     
-        int noteWidth = 25;
+        int noteWidth = 24;
         int left = Math.Max(0, Console.WindowWidth - noteWidth - 2);
         int top = Math.Max(0, Console.WindowHeight - stickyNoteItems.Count - 6);
     
@@ -68,7 +68,7 @@ class Context {
         Console.WriteLine(border);
     
         Console.SetCursorPosition(left, top + 1);
-        Console.WriteLine("|    MIN TO-DO LIST     |");
+        Console.WriteLine("|    MIN TO-DO LIST    |");
     
         Console.SetCursorPosition(left, top + 2);
         Console.WriteLine(border);
@@ -86,7 +86,7 @@ class Context {
             if (item.Key.HaveCompleted)
             {
                 task = "\u001b[9m" + task + "\u001b[29m";
-                Console.WriteLine($"| {task,-32}|");
+                Console.WriteLine($"| {task,-30}|");
             }
             else 
             {
