@@ -45,13 +45,13 @@ class Context {
     {
         Dictionary<Space, string> stickyNoteItems = new()
         {
-            { rooms[3], "Go to work" },
-            { rooms[1], "Fix the heating" },
-            { rooms[2], "Mow the grass" },
-            { rooms[6], "Go shopping" },
-            { rooms[5], "Buy groceries" },
-            { rooms[4], "Plan the work trip" },
-            { rooms[0], "Eat dinner" }
+            { rooms[3], "Gå på arbejde" },
+            { rooms[1], "Fiks varmen" },
+            { rooms[2], "Slå grasset" },
+            { rooms[6], "Køb ind" },
+            { rooms[5], "Køb madvare" },
+            { rooms[4], "Planlæg arbejds" },
+            { rooms[0], "Spis frokost" }
         };
     
         int previousLeft = Console.CursorLeft;
@@ -68,7 +68,7 @@ class Context {
         Console.WriteLine(border);
     
         Console.SetCursorPosition(left, top + 1);
-        Console.WriteLine("|       MY TO-DO LIST   |");
+        Console.WriteLine("|    MIN TO-DO LIST     |");
     
         Console.SetCursorPosition(left, top + 2);
         Console.WriteLine(border);
@@ -86,7 +86,7 @@ class Context {
             if (item.Key.HaveCompleted)
             {
                 task = "\u001b[9m" + task + "\u001b[29m";
-                Console.WriteLine($"| {task,-31}|");
+                Console.WriteLine($"| {task,-32}|");
             }
             else 
             {
