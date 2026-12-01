@@ -5,12 +5,12 @@
       {
         "option": "Jeg spiser resterne fra i går og undgår at smide spiselig mad ud.",
         "pointValue": -0.493,
-        "itemMessage": "test"
+        "itemMessage": "Madspild i Danmark udleder hvert år 2 mio. ton CO2. Det svarer til 3,4% af Danmarks samlede CO2-udledninger."
       },
       {
-        "option": "Jeg gemmer resterne til en anden dag og laver noget nyt.",
+        "option": "Jeg smider resterne ud og laver noget nyt.",
         "pointValue": 0,
-        "itemMessage": "test"
+        "itemMessage": "Omkring ⅓ af alle fødevarer bliver smidt ud på verdensplan"
       }
     ]
   },
@@ -20,12 +20,12 @@
       {
         "option": "Jeg tager en ekstra trøje på og beholder den nuværende temperatur.",
         "pointValue": -2.59,
-        "itemMessage": "test"
+        "itemMessage": "Ved at sænke temperaturen med 1 grad sparer man omkring 5% på ens energiforbrug"
       },
       {
         "option": "Jeg skruer op for varmen",
         "pointValue": 0,
-        "itemMessage": "test"
+        "itemMessage": "Ved 1 grads stigning i temperatur stiger forbrug med omkring 5%"
       }
     ]
   },
@@ -35,12 +35,12 @@
       {
         "option": "Køb en elektrisk græsslåmaskine",
         "pointValue": -0.114,
-        "itemMessage": "test"
+        "itemMessage": "En elektrisk græsslåmaskine bruger omkring 70% mindre CO2 end en på benzin"
       },
       {
         "option": "Køb en benzindrevet græsslåmaskine",
         "pointValue": 0,
-        "itemMessage": "test"
+        "itemMessage": "At bruge en benzindrevet græsslåmaskine udleder cirka den samme mængde forurening som at køre 150km i en bil"
       }
     ]
   },
@@ -50,12 +50,12 @@
       {
         "option": "En elektrisk bil",
         "pointValue": -2.99,
-        "itemMessage": "Petrol"
+        "itemMessage": "En elbil udleder omkring 73% mindre CO2e i sin livstid end en forbrændings bil"
       },
       {
         "option": "En benzin bil",
         "pointValue": 0,
-        "itemMessage": "test"
+        "itemMessage": "Biler står for omkring 60% af udledningen af al transport"
       }
     ]
   },
@@ -65,22 +65,22 @@
       {
         "option": "Bil",
         "pointValue": -0.26,
-        "itemMessage": "test"
+        "itemMessage": "Omkring 12% af gennemsnitsdanskerens CO2 udledning kommer fra rejser. Størstedelen af udledningen kommer fra den transportform man vælger at bruge."
       },
       {
         "option": "Elektrisk bil",
         "pointValue": -0.4,
-        "itemMessage": "test"
+        "itemMessage": "Omkring 12% af gennemsnitsdanskerens CO2 udledning kommer fra rejser. Størstedelen af udledningen kommer fra den transportform man vælger at bruge."
       },
       {
         "option": "Tog",
         "pointValue": -0.46,
-        "itemMessage": "test"
+        "itemMessage": "Omkring 12% af gennemsnitsdanskerens CO2 udledning kommer fra rejser. Størstedelen af udledningen kommer fra den transportform man vælger at bruge."
       },
       {
         "option": "Flyver",
         "pointValue": 0,
-        "itemMessage": "test"
+        "itemMessage": "Omkring 12% af gennemsnitsdanskerens CO2 udledning kommer fra rejser. Størstedelen af udledningen kommer fra den transportform man vælger at bruge."
       }
     ]
   },
@@ -90,17 +90,17 @@
       {
         "option": "Køb brugt",
         "pointValue": -0.14,
-        "itemMessage": "test"
+        "itemMessage": "Genbrugstøj udleder stadig noget grundet transport og håndtering"
       },
       {
         "option": "Køb nyt",
         "pointValue": 0,
-        "itemMessage": "test"
+        "itemMessage": "En ny t-shirt udleder omkring 2.1kg CO2"
       },
       {
         "option": "Ikke køb noget",
         "pointValue": -0.96,
-        "itemMessage": "test"
+        "itemMessage": " "
       }
     ]
   },
@@ -110,22 +110,22 @@
       {
         "option": "Køb vegansk",
         "pointValue": -4.79,
-        "itemMessage": "test"
+        "itemMessage": "Ifølge Forbrug.dk er det at blive vegetar det 2. mest effektive tiltag hvis man ønsker at reducere sit CO2 udslip. Det sparer næsten det samme som at erstatte et oliefyr med en varmepumpe."
       },
       {
         "option": "Køb mindre",
         "pointValue": -1.51,
-        "itemMessage": "test"
+        "itemMessage": " "
       },
       {
         "option": "Køb organisk",
         "pointValue": -0.14,
-        "itemMessage": "test"
+        "itemMessage": " "
       },
       {
         "option": "Forbliv uændret",
         "pointValue": 0,
-        "itemMessage": "test"
+        "itemMessage": " "
       }
     ]
   }
