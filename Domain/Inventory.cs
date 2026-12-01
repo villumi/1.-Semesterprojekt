@@ -19,7 +19,7 @@ public class Inventory {
        foreach (Item item in this.items) {
            string line = item.roomName + " : " + item.Name;
            if (item.PointValue < 0) {
-               line += " (saved " + (-item.PointValue) + " kg C02e)";
+               line += " (sparede " + (-item.PointValue) + " kg C02e)";
            }
         Console.WriteLine(line);
        }

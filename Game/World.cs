@@ -1,34 +1,34 @@
 /* World class for modeling the entire in-game world
  */
 
-class World {
-  Space entry;
-  
-  public World () {
-    Space room    = new Space("Room");
-    Space home = new Space("Home");
-    Space garden = new Space("Garden");
-    Space driveway     = new Space("Driveway");
-    Space workplace      = new Space("Workplace");
-    Space supermarket  = new Space("Supermarket");
-    Space shopping  = new Space("Shopping");
-
-    room.AddEdge("home", home);
-    home.AddEdge("room", room);
-    home.AddEdge("driveway", driveway);
-    home.AddEdge("garden", garden);
-    garden.AddEdge("home", home);
-    driveway.AddEdge("home", home);
-    driveway.AddEdge("workplace", workplace);
-    driveway.AddEdge("supermarket", supermarket);
-    driveway.AddEdge("shopping", shopping);
-    workplace.AddEdge("driveway", driveway);
-    workplace.AddEdge("shopping", shopping);
-    workplace.AddEdge("supermarket", supermarket);
-    shopping.AddEdge("driveway", driveway);
-    shopping.AddEdge("supermarket", supermarket);
-    supermarket.AddEdge("driveway", driveway);
-    supermarket.AddEdge("shopping", shopping);
+ class World {
+     Space entry;
+ 
+     public World() {
+         Space room = new Space("Værelse");
+         Space home = new Space("Hjem");
+         Space garden = new Space("Have");
+         Space driveway = new Space("Indkørsel");
+         Space workplace = new Space("Arbejde");
+         Space supermarket = new Space("Supermarked");
+         Space shopping = new Space("Butik");
+ 
+         room.AddEdge("hjem", home);
+         home.AddEdge("værelse", room);
+         home.AddEdge("indkørsel", driveway);
+         home.AddEdge("have", garden);
+         garden.AddEdge("hjem", home);
+         driveway.AddEdge("hjem", home);
+         driveway.AddEdge("arbejde", workplace);
+         driveway.AddEdge("supermarked", supermarket);
+         driveway.AddEdge("butik", shopping);
+         workplace.AddEdge("indkørsel", driveway);
+         workplace.AddEdge("butik", shopping);
+         workplace.AddEdge("supermarked", supermarket);
+         shopping.AddEdge("indkørsel", driveway);
+         shopping.AddEdge("supermarked", supermarket);
+         supermarket.AddEdge("indkørsel", driveway);
+         supermarket.AddEdge("butik", shopping);
     
     this.entry = room;
 

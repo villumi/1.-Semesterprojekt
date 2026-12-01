@@ -1,129 +1,129 @@
 {
-  "Room": {
-    "roomMessage": "You wake up and you are hungry. You go to the fridge where you see last night's leftovers. You don't really want this for breakfast, but is it worth it to just throw it out?\n You consider making a new meal, but that might mean even more leftovers ending up in the fridge.\n\nUse 'choose leftovers' or 'choose cook' to select a option\nWhat do you do?",
+  "Værelse": {
+    "roomMessage": "Du vågner og er sulten. Du går ud til køleskabet og ser rester fra igår.\nDu vil ikke rigtigt spise det til morgenmad, men er det værd at smide ud?\nDu overvejer at lave et nyt måltid, men det betyder at der måske ender endnu flere rester i køleskabet.\n\nBrug tasterne '1' og '2' til at vælge et valg\nHvad vil du gøre?",
     "items": [
       {
-        "option": "leftovers",
+        "option": "Jeg spiser resterne fra i går og undgår at smide spiselig mad ud.",
         "pointValue": -0.493,
         "itemMessage": "test"
       },
       {
-        "option": "cook",
+        "option": "Jeg gemmer resterne til en anden dag og laver noget nyt.",
         "pointValue": 0,
         "itemMessage": "test"
       }
     ]
   },
-  "Home": {
-    "roomMessage": "It is a cold fall day. You begin to freeze and you go to turn up the radiator. Heating your home takes energy and even small changes to the temperature has a big impact on your CO2 emission. Each degree you turn up the heat releases 5% more CO2.\n\nWhat do you do?",
+  "Hjem": {
+    "roomMessage": "Det er en kold efterårsdag, og du sidder på dit værelse.\nDu begynder at fryse og overvejer derfor at skrue op for radiatoren. Opvarmning af boligen kræver energi, \nog selv små ændringer i temperaturen kan have betydning for dit samlede energiforbrug.\nHvad vil du gøre?",
     "items": [
       {
-        "option": "sweater",
+        "option": "Jeg tager en ekstra trøje på og beholder den nuværende temperatur.",
         "pointValue": -2.59,
         "itemMessage": "test"
       },
       {
-        "option": "heating",
+        "option": "Jeg skruer op for varmen",
         "pointValue": 0,
         "itemMessage": "test"
       }
     ]
   },
-  "Garden": {
-    "roomMessage": "You realise that you need to mow the grass. Your old mower is broken, and you debate with yourself whether or not you should just get a new one. Maybe an electric one even though it might need to get charged halfway through. A new petrol driven one will get the job done easily with petrol to spare.\n\nWhat do you choose?",
+  "Have": {
+    "roomMessage": "Du indser, at du er nødt til at slå græsset. Din gamle græsslåmaskine er gået i stykker, og du overvejer, om du bare skal købe en ny.\n Måske en elektrisk model, selvom den måske skal oplades halvvejs gennem arbejdet.\n En ny benzindrevet græsslåmaskine vil nemt kunne klare opgaven, og der vil endda være benzin til overs.\n\nHvad vil du gøre?",
     "items": [
       {
-        "option": "electric",
+        "option": "Køb en elektrisk græsslåmaskine",
         "pointValue": -0.114,
         "itemMessage": "test"
       },
       {
-        "option": "petrol",
+        "option": "Køb en benzindrevet græsslåmaskine",
         "pointValue": 0,
         "itemMessage": "test"
       }
     ]
   },
-  "Driveway": {
-    "roomMessage": "You need a car to get to work. Your choices are an electric car or a petrol car. On average people emit around 1.5 tons of CO2e a year on private transportation. That is counting both production of the vehicle and running it.\n\nWhat do you buy?",
+  "Indkørsel": {
+    "roomMessage": "Du står i indkørslen og mangler en bil til at kunne komme på arbejde. Valget står mellem en elbil og en brændstofbil.\nDanskere udleder i gennemsnit 1,4 tons CO2e om året for private transportmidler. Det gælder både køb og kørsel.\nHvilket valg er bedst baseret på bilens udledning gennem dets levetid.\n\nHvad vil du købe?",
     "items": [
       {
-        "option": "electric",
+        "option": "En elektrisk bil",
         "pointValue": -2.99,
-        "itemMessage": "test"
+        "itemMessage": "Petrol"
       },
       {
-        "option": "petrol",
+        "option": "En benzin bil",
         "pointValue": 0,
         "itemMessage": "test"
       }
     ]
   },
-  "Workplace": {
-    "roomMessage": "You talk with one of your coworkers about a trip they went on recently. They went to Vienna with the entire family. You get so inspired that you decide to book a trip yourself.\n\nAbout 12% of the average CO2 emissions stems from vacations. It is mostly from the transportation used to get to these destinations that emits a massive amount of CO2.\n\nWhat means of transport do you choose?",
+  "Arbejde": {
+    "roomMessage": "Du taler med en af dine kollegaer om en rejse, som de for nylig har været på. De tog til Wien med hele familien. Du bliver så inspireret, at du beslutter dig for selv at bestille en rejse.\n\nOmkring 12 % af de gennemsnitlige CO₂-udledninger stammer fra ferier. Det er især transporten til og fra destinationerne, der udleder store mængder CO₂.\n\nHvilket transportmiddel vælger du?",
     "items": [
       {
-        "option": "car",
+        "option": "Bil",
         "pointValue": -0.26,
         "itemMessage": "test"
       },
       {
-        "option": "electric",
+        "option": "Elektrisk bil",
         "pointValue": -0.4,
         "itemMessage": "test"
       },
       {
-        "option": "train",
+        "option": "Tog",
         "pointValue": -0.46,
         "itemMessage": "test"
       },
       {
-        "option": "plane",
+        "option": "Flyver",
         "pointValue": 0,
         "itemMessage": "test"
       }
     ]
   },
-  "Shopping": {
-    "roomMessage": "You think you need some new clothes, but at this point you are a bit more environmentally conscious. You go into the thrift store looking for some new t-shirts, but the selection is not as big as you are used to on the internet. You might be able to find about 30% of what you need at the thrift store.\n\nWhat do you do?",
+  "Butik": {
+    "roomMessage": "Du synes, at du mangler noget nyt tøj, men på dette tidspunkt er du blevet lidt mere miljøbevidst. Du går ind i en genbrugsbutik på udkig efter nogle nye T-shirts, men udvalget er ikke lige så stort, som du er vant til på internettet. Du kan måske finde omkring 30 % af det, du mangler, i genbrugsbutikken.\n\nHvad gør du?",
     "items": [
       {
-        "option": "used",
+        "option": "Køb brugt",
         "pointValue": -0.14,
         "itemMessage": "test"
       },
       {
-        "option": "new",
+        "option": "Køb nyt",
         "pointValue": 0,
         "itemMessage": "test"
       },
       {
-        "option": "nothing",
+        "option": "Ikke køb noget",
         "pointValue": -0.96,
         "itemMessage": "test"
       }
     ]
   },
-  "Supermarket": {
-    "roomMessage": "It is time to go shopping. Your choices in the supermarket is one of the biggest ways that you can reduce your carbon footprint. That is why you have decided to shop a bit differently today.\n\nHow has your shopping changed?",
+  "Supermarked": {
+    "roomMessage": "Det er tid til at handle ind. Dine valg i supermarkedet er en af de største måder, du kan reducere dit CO₂-aftryk på. Derfor har du besluttet dig for at handle lidt anderledes i dag.\n\nHvordan har dine indkøb ændret sig?",
     "items": [
       {
-        "option": "vegan",
+        "option": "Køb vegansk",
         "pointValue": -4.79,
         "itemMessage": "test"
       },
       {
-        "option": "less",
+        "option": "Køb mindre",
         "pointValue": -1.51,
         "itemMessage": "test"
       },
       {
-        "option": "organic",
+        "option": "Køb organisk",
         "pointValue": -0.14,
         "itemMessage": "test"
       },
       {
-        "option": "unchanged",
+        "option": "Forbliv uændret",
         "pointValue": 0,
         "itemMessage": "test"
       }
