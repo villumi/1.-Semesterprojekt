@@ -86,7 +86,7 @@ class Context {
             if (item.Key.HaveCompleted)
             {
                 task = "\u001b[9m" + task + "\u001b[29m";
-                Console.WriteLine($"| {task,-30}|");
+                Console.WriteLine($"| {task,-31}|");
             }
             else 
             {
@@ -110,22 +110,27 @@ class Context {
     public void GameComplete () {
         PrintStickyNote();
         double completescore = inventory.CalculateScore();
-        Console.WriteLine("Your total score is: " + Math.Round(completescore, 1));
+        Console.Clear();
+        Console.WriteLine("Din totale score er: " + Math.Round(completescore, 1));
         if (completescore<15.5) {
-            Console.WriteLine("That means you are a CLIMATE FORERUNNER");
+            Console.WriteLine("Det betyder du er en klima forløber");
         } else if (completescore>20) {
-            Console.WriteLine("That means you are an AVERAGE CONSUMER");
+            Console.WriteLine("Det betyder at du er en gennemsnitlig forbruger");
         } else {
-            Console.WriteLine("That means you are CLIMATE CONSCIOUS");
+            Console.WriteLine("Det betyder at du er klima bevidst");
         }
 
         double savedTons = Math.Round(inventory.CalculateSavedCO2(), 1);
         
         Console.WriteLine();
-        Console.WriteLine("The amount of saved tons of CO2e pr year if a percentage of the danish population did as you:");
-        Console.WriteLine($"If 100% did as you: {savedTons:N0} tons CO2e");
-        Console.WriteLine($"If 50% did as you: {savedTons*0.5:N0} tons CO2e");
-        Console.WriteLine($"If 20% did as you: {savedTons*0.20:N0} tons CO2e");
+        Console.WriteLine("Mængden ");
+        Console.WriteLine("Mængden af sparede tons CO2e om året, hvis en procentdel af den danske befolkning gjorde som dig:");
+        Console.WriteLine($"Hvis 100% gjorde som dig: {savedTons:N0} tons CO2e");
+        Console.WriteLine($"Hvis 50% gjorde som dig: {savedTons*0.5:N0} tons CO2e");
+        Console.WriteLine($"Hvis 20% gjorde som dig: {savedTons*0.20:N0} tons CO2e");
+        Console.WriteLine();
+        Console.WriteLine("En opsummering af dine valg:");
+        inventory.GetItems();
         Console.WriteLine();
         done = true;
     }

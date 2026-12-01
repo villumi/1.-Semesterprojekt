@@ -17,8 +17,6 @@
     public IReadOnlyCollection<Item> Items => items;
     private string roomMessage;
     public static int TotalRooms { get; private set; }
-    //public bool roomCompleted;
-
     public Space (string name) : base(name)
     {
         TotalRooms++;
@@ -31,7 +29,7 @@
     }
     
     public void Welcome () {
-        Console.WriteLine("You are now at "+name);
+        Console.WriteLine("Du er nu ved: "+name);
         if (!haveVisited)
         {
             Console.WriteLine(roomMessage);
@@ -45,9 +43,9 @@
             }
             haveVisited = true;
         } else {
-            Console.WriteLine("- This room has been visited there is nothing left to see");
+            Console.WriteLine("- Dette rum er allerade blevet besøgt og der er intet tilbage at se");
             Console.WriteLine();
-            Console.WriteLine("Current exits are:");
+            Console.WriteLine("Mulige udgange er:");
             foreach (String exit in edges.Keys) { //Has access to edges.Keys as space is a child class of node
                 Console.WriteLine(" - "+exit);
                 }
@@ -58,9 +56,9 @@
     public void Complete (Item choice) {
         if (!HaveCompleted){ //Guard so a room can only be completed once
             HaveCompleted = true;
-            Console.WriteLine("Your choice saved "+choice.PointValue+" kg CO2e");
+            Console.WriteLine("Dit valg sparede "+choice.PointValue+" kg CO2e");
             Console.WriteLine(choice.ItemMessage);
-            Console.WriteLine("Current exits are:");
+            Console.WriteLine("Mulige udgange er:");
             foreach (String exit in edges.Keys) { //Has access to edges.Keys as space is a child class of node
             Console.WriteLine(" - "+exit);
             }
@@ -71,7 +69,7 @@
     public void Complete () {
         if (!HaveCompleted){ //Guard so a room can only be completed once
             HaveCompleted = true;
-            Console.WriteLine("Current exits are:");
+            Console.WriteLine("Mulige udgange er:");
             foreach (String exit in edges.Keys) { //Has access to edges.Keys as space is a child class of node
             Console.WriteLine(" - "+exit);
             }

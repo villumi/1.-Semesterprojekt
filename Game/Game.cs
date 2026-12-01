@@ -7,16 +7,16 @@ class Game {
   
   static void Main (string[] args) {
     Console.Clear();
-    Console.WriteLine("Welcome to the Climate GO-GETTERS!");
-    Console.WriteLine("Here are the commands:");
-    Console.WriteLine(" - exit  Exit the program");
-    Console.WriteLine(" - quit  Exit the program");
-    Console.WriteLine(" - bye   Exit the program");
-    Console.WriteLine(" - go 'room name'  Follow an exit");
-    Console.WriteLine(" - 1,2,3 Choose an option");
-    Console.WriteLine(" - help  Display a help message");
+    Console.WriteLine("Velkommen til Klima GO-GETTERS!");
+    Console.WriteLine("Her er kommandoerne:");
+    Console.WriteLine(" - exit  Lukker for programmet");
+    Console.WriteLine(" - quit  Lukker for programmet");
+    Console.WriteLine(" - bye   Lukker for programmet");
+    Console.WriteLine(" - gå 'rum navn'  Følger en udgang");
+    Console.WriteLine(" - 1, 2, 3   For at tage et valg");
+    Console.WriteLine(" - hjælp     Viser denne besked");
     Console.WriteLine("");
-    Console.WriteLine("Press Enter to continue");
+    Console.WriteLine("Tryk 'Enter' for at forsætte");
     while (true){
         Console.ReadLine();
         break;
@@ -38,11 +38,14 @@ class Game {
           if(chosen!=null)
           {
               if (context.GetCurrent().HaveCompleted) {
-                  Console.WriteLine("No choices left to make here");
-                } else {
+                  Console.WriteLine("Der er ikke flere valg i dette rum");
+                } else 
+                {
+                    
                 Console.Clear();
+                chosen.roomName = context.GetCurrent().GetName();
                 context.GetInventory().AddItemToInventory(chosen);
-                Console.WriteLine("You chose " + chosen.Name);
+                Console.WriteLine("Du valgte '" + chosen.Name + "'");
                 context.GetCurrent().Complete(chosen);
                 context.IncrementRooms();
                 context.PrintStickyNote();
@@ -55,7 +58,7 @@ class Game {
           }
           else
           {
-              Console.WriteLine("That is not a option?");
+              Console.WriteLine("Dette er ikke en mulighed?");
           }
       } else {
       switch (command) {
@@ -64,50 +67,39 @@ class Game {
         case "bye":
           context.MakeDone();
           break;
-        case "go":
+        case "gå":
           if (context.GetCurrent().HaveCompleted) {
             if (parameters.Length!=1) {
-                Console.WriteLine("I don't seem to know where that is 🤔");
+                Console.WriteLine("Jeg ved vist ikke, hvor det er 🤔");
                 break; //Changed a return to a break (return closed the game)
             }
             try {
                 context.Transition(parameters[0]);
                 context.PrintStickyNote();
             } catch (KeyNotFoundException) {
-                Console.WriteLine("You cannot enter there.");
+                Console.WriteLine("Du kan ikke gå der.");
             }
           } else {
-            Console.WriteLine("You haven't completed the room yet");
+            Console.WriteLine("Du har ikke færdiggjort rummet endnu");
           }
           break;
-        case "help":
-          Console.WriteLine(" - exit  Exit the program");
-          Console.WriteLine(" - quit  Exit the program");
-          Console.WriteLine(" - bye   Exit the program");
-          Console.WriteLine(" - go    Follow an exit");
-          Console.WriteLine(" - 1,2,3 Choose an option");
-          Console.WriteLine(" - help  Display a help message");
-          break;
-
-        case "complete": //remove, made to check functionality of completing player choice. 
-          Console.WriteLine("Auto completed room");
-          context.GetCurrent().Complete();
-          //Incremeants rooms completed variable when a room is completed
-          context.IncrementRooms();
-          //Checks if rooms completed is equal to total rooms
-          if (context.RoomsCompleted == Space.TotalRooms) {
-              //Calls the gamecomplete method
-              context.GameComplete();
-          }
+        case "hjælp":
+            Console.WriteLine("Her er kommandoerne:");
+            Console.WriteLine(" - exit  Lukker for programmet");
+            Console.WriteLine(" - quit  Lukker for programmet");
+            Console.WriteLine(" - bye   Lukker for programmet");
+            Console.WriteLine(" - gå 'rum navn'  Følger en udgang");
+            Console.WriteLine(" - 1, 2, 3   For at tage et valg");
+            Console.WriteLine(" - hjælp     Viser denne besked");
           break;
         default:
-          Console.WriteLine("Woopsie, I don't understand '"+command+"' 😕");
+          Console.WriteLine("Hovsa, jeg forstår ikke '"+command+"' 😕");
           break;
       }
     }
     }
 
-    Console.WriteLine("Game Over 😥");
+    //Console.WriteLine("Game Over 😥");
   }
   
   private static string[] GetParameters (string[] input) {
