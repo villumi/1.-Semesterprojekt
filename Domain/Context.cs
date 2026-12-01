@@ -1,0 +1,149 @@
+/* Context class to hold all context relevant to a session.
+ */
+
+namespace Domain {
+    class Context {
+    private Space current;
+    private bool done = false;
+    public int RoomsCompleted { get; private set; }
+    private Inventory inventory = new Inventory(); 
+    private Space[] rooms;
+    
+    public Context (Space node, Space[] rooms) {
+        current = node;
+        this.rooms = rooms;
+    }
+    
+    //Getters and setters
+    public Space GetCurrent() {
+        return current;
+    }
+    
+    public Inventory GetInventory() {
+        return inventory;
+    }
+    
+    public void IncrementRooms() {
+        RoomsCompleted++;
+    }
+    
+    //Transition between rooms
+    public void Transition (string direction) {
+        Space next = current.FollowEdge(direction);
+        if (next==null) {
+        Console.WriteLine("Du er forvirret og går rundt i en cirkel, mens du leder efter '"+direction+"'. Til sidst giver du op. 😩");
+        } else {
+        Console.Clear();
+        current.Goodbye();
+        current = next;
+        current.Welcome();
+        }
+        }
+    
+    
+    
+        public void PrintStickyNote()
+        {
+            Dictionary<Space, string> stickyNoteItems = new()
+            {
+                { rooms[3], "Tag på arbejde" },
+                { rooms[1], "Fiks varmen" },
+                { rooms[2], "Slå grasset" },
+                { rooms[6], "Køb tøj" },
+                { rooms[5], "Køb madvare" },
+                { rooms[4], "Planlæg Rejse" },
+                { rooms[0], "Spis frokost" }
+            };
+        
+            int previousLeft = Console.CursorLeft;
+            int previousTop = Console.CursorTop;
+        
+            int noteWidth = 24;
+            int left = Math.Max(0, Console.WindowWidth - noteWidth - 2);
+            int top = Math.Max(0, Console.WindowHeight - stickyNoteItems.Count - 6);
+        
+            string border = "+" + new string('-', noteWidth - 2) + "+";
+        
+            Console.SetCursorPosition(left, top);
+            Console.ForegroundColor = ConsoleColor.Yellow;
+            Console.WriteLine(border);
+        
+            Console.SetCursorPosition(left, top + 1);
+            Console.WriteLine("|    MIN TO-DO LIST    |");
+        
+            Console.SetCursorPosition(left, top + 2);
+            Console.WriteLine(border);
+        
+            Console.ForegroundColor = ConsoleColor.White;
+        
+            int i = 0;
+        
+            foreach (var item in stickyNoteItems)
+            {
+                Console.SetCursorPosition(left, top + 3 + i);
+        
+                string task = item.Value;
+                
+                if (item.Key.HaveCompleted)
+                {
+                    task = "\u001b[9m" + task + "\u001b[29m";
+                    Console.WriteLine($"| {task,-30}|");
+                }
+                else 
+                {
+                    Console.WriteLine($"| {task,-21}|");
+                }
+    
+                i++;
+            }
+        
+            Console.ForegroundColor = ConsoleColor.Yellow;
+            Console.SetCursorPosition(left, top + 3 + stickyNoteItems.Count);
+            Console.WriteLine(border);
+        
+            Console.ResetColor();
+        
+            Console.SetCursorPosition(previousLeft, previousTop);
+        }
+    
+    
+        //Method to call when all rooms are completed
+        public void GameComplete () {
+            PrintStickyNote();
+            double completescore = inventory.CalculateScore();
+            Console.Clear();
+            Console.WriteLine("Din totale score er: " + Math.Round(completescore, 1));
+            if (completescore<15.5) {
+                Console.WriteLine("Det betyder du er en klima forløber");
+            } else if (completescore>20) {
+                Console.WriteLine("Det betyder at du er en gennemsnitlig forbruger");
+            } else {
+                Console.WriteLine("Det betyder at du er klima bevidst");
+            }
+    
+            double savedTons = Math.Round(inventory.CalculateSavedCO2(), 1);
+            
+            Console.WriteLine();
+            Console.WriteLine("Mængden ");
+            Console.WriteLine("Mængden af sparede tons CO2e om året, hvis en procentdel af den danske befolkning gjorde som dig:");
+            Console.WriteLine($"Hvis 100% gjorde som dig: {savedTons:N0} tons CO2e");
+            Console.WriteLine($"Hvis 50% gjorde som dig: {savedTons*0.5:N0} tons CO2e");
+            Console.WriteLine($"Hvis 20% gjorde som dig: {savedTons*0.20:N0} tons CO2e");
+            Console.WriteLine();
+            Console.WriteLine("En opsummering af dine valg:");
+            inventory.GetItems();
+            Console.WriteLine();
+            done = true;
+        }
+    
+        
+    
+    public void MakeDone () {
+        done = true;
+    }
+    
+    public bool IsDone () {
+        return done;
+    }
+    }
+}
