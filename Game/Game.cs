@@ -3,7 +3,7 @@
 
 class Game {
   static World    world    = new World();
-  static Context  context  = new Context(world.GetEntry());
+  static Context context = new Context(world.GetEntry(), world.GetRooms());
   
   static void Main (string[] args) {
     Console.Clear();
@@ -41,11 +41,11 @@ class Game {
                   Console.WriteLine("No choices left to make here");
                 } else {
                 Console.Clear();
-                context.PrintStickyNote();
                 context.GetInventory().AddItemToInventory(chosen);
                 Console.WriteLine("You chose " + chosen.Name);
                 context.GetCurrent().Complete(chosen);
                 context.IncrementRooms();
+                context.PrintStickyNote();
                 //Checks if rooms completed is equal to total rooms
                 if (context.RoomsCompleted == Space.TotalRooms) {
                     //Calls the gamecomplete method
@@ -72,6 +72,7 @@ class Game {
             }
             try {
                 context.Transition(parameters[0]);
+                context.PrintStickyNote();
             } catch (KeyNotFoundException) {
                 Console.WriteLine("You cannot enter there.");
             }

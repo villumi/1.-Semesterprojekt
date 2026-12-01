@@ -6,9 +6,11 @@ class Context {
   private bool done = false;
   public int RoomsCompleted { get; private set; }
   private Inventory inventory = new Inventory(); 
+  private Space[] rooms;
   
-  public Context (Space node) {
-    current = node;
+  public Context (Space node, Space[] rooms) {
+      current = node;
+      this.rooms = rooms;
   }
 
   //Getters and setters
@@ -34,12 +36,79 @@ class Context {
       current.Goodbye();
       current = next;
       current.Welcome();
-      PrintStickyNote();
       }
     }
 
+
+  
+    public void PrintStickyNote()
+    {
+        Dictionary<Space, string> stickyNoteItems = new()
+        {
+            { rooms[3], "Go to work" },
+            { rooms[1], "Fix the heating" },
+            { rooms[2], "Mow the grass" },
+            { rooms[6], "Go shopping" },
+            { rooms[5], "Buy groceries" },
+            { rooms[4], "Plan the work trip" },
+            { rooms[0], "Eat dinner" }
+        };
+    
+        int previousLeft = Console.CursorLeft;
+        int previousTop = Console.CursorTop;
+    
+        int noteWidth = 25;
+        int left = Math.Max(0, Console.WindowWidth - noteWidth - 2);
+        int top = Math.Max(0, Console.WindowHeight - stickyNoteItems.Count - 6);
+    
+        string border = "+" + new string('-', noteWidth - 2) + "+";
+    
+        Console.SetCursorPosition(left, top);
+        Console.ForegroundColor = ConsoleColor.Yellow;
+        Console.WriteLine(border);
+    
+        Console.SetCursorPosition(left, top + 1);
+        Console.WriteLine("|       MY TO-DO LIST   |");
+    
+        Console.SetCursorPosition(left, top + 2);
+        Console.WriteLine(border);
+    
+        Console.ForegroundColor = ConsoleColor.White;
+    
+        int i = 0;
+    
+        foreach (var item in stickyNoteItems)
+        {
+            Console.SetCursorPosition(left, top + 3 + i);
+    
+            string task = item.Value;
+            
+            if (item.Key.HaveCompleted)
+            {
+                task = "\u001b[9m" + task + "\u001b[29m";
+                Console.WriteLine($"| {task,-30}|");
+            }
+            else 
+            {
+                Console.WriteLine($"| {task,-21}|");
+            }
+
+            i++;
+        }
+    
+        Console.ForegroundColor = ConsoleColor.Yellow;
+        Console.SetCursorPosition(left, top + 3 + stickyNoteItems.Count);
+        Console.WriteLine(border);
+    
+        Console.ResetColor();
+    
+        Console.SetCursorPosition(previousLeft, previousTop);
+    }
+   
+
     //Method to call when all rooms are completed
     public void GameComplete () {
+        PrintStickyNote();
         double completescore = inventory.CalculateScore();
         Console.WriteLine("Your total score is: " + Math.Round(completescore, 1));
         if (completescore<15.5) {
@@ -61,49 +130,7 @@ class Context {
         done = true;
     }
 
-    public void PrintStickyNote()
-    {
-      string[] items =
-      {
-          "Go to work",
-          "Eat dinner",
-          "Mow the grass",
-          "Go shopping",
-          "Buy groceries"
-      };
-      int previousLeft = Console.CursorLeft;
-      int previousTop = Console.CursorTop;
-      int noteWidth = 25;
-      int left = Math.Max(0, Console.WindowWidth - noteWidth - 2);
-      int top = Math.Max(0, Console.WindowHeight - items.Length - 6);
-
-      string border = "+" + new string('-', noteWidth - 2) + "+";
-
-      Console.SetCursorPosition(left, top);
-      Console.ForegroundColor = ConsoleColor.Yellow;
-      Console.WriteLine(border);
-
-      Console.SetCursorPosition(left, top + 1);
-      Console.WriteLine("|       MY TO-DO LIST   |");
-
-      Console.SetCursorPosition(left, top + 2);
-      Console.WriteLine(border);
-
-      Console.ForegroundColor = ConsoleColor.White;
-
-      for (int i = 0; i < items.Length; i++)
-      {
-          Console.SetCursorPosition(left, top + 3 + i);
-          Console.WriteLine($"| {i + 1}. {items[i],-19}|");
-      }
-
-      Console.ForegroundColor = ConsoleColor.Yellow;
-      Console.SetCursorPosition(left, top + 3 + items.Length);
-      Console.WriteLine(border);
-
-      Console.ResetColor();
-      Console.SetCursorPosition(previousLeft, previousTop);
-    }
+    
   
   public void MakeDone () {
     done = true;
