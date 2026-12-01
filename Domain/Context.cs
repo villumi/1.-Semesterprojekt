@@ -39,7 +39,19 @@ namespace Domain {
         current.Welcome();
         }
         }
-    
+
+        //
+        public void RoomComplete(Item chosen) {
+            chosen.roomName = GetCurrent().GetName();
+            GetInventory().AddItemToInventory(chosen);
+            GetCurrent().Complete(chosen);
+            IncrementRooms();
+            PrintStickyNote();
+            if (RoomsCompleted == Space.TotalRooms) {
+                //Calls the gamecomplete method
+                GameComplete();
+            }
+        }
     
     
         public void PrintStickyNote()

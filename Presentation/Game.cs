@@ -42,19 +42,9 @@ namespace Presentation {
                     Console.WriteLine("Der er ikke flere valg i dette rum");
                     } else 
                     {
-                        
                     Console.Clear();
-                    chosen.roomName = context.GetCurrent().GetName();
-                    context.GetInventory().AddItemToInventory(chosen);
                     Console.WriteLine("Du valgte '" + chosen.Name + "'");
-                    context.GetCurrent().Complete(chosen);
-                    context.IncrementRooms();
-                    context.PrintStickyNote();
-                    //Checks if rooms completed is equal to total rooms
-                    if (context.RoomsCompleted == Space.TotalRooms) {
-                        //Calls the gamecomplete method
-                        context.GameComplete();
-                    }
+                    context.RoomComplete(chosen);   
                 }
             }
             else
@@ -70,7 +60,7 @@ namespace Presentation {
             if (context.GetCurrent().HaveCompleted) {
                 if (parameters.Length!=1) {
                     Console.WriteLine("Jeg ved vist ikke, hvor det er 🤔");
-                    break; //Changed a return to a break (return closed the game)
+                    break; 
                 }
                 try {
                     context.Transition(parameters[0]);

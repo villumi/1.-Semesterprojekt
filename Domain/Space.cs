@@ -1,6 +1,5 @@
 /* Space class for modeling spaces (rooms, caves, ...)
  */
- using System.Text.Json;
  using Data;
 
  namespace Domain {
