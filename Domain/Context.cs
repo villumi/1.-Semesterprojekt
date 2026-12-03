@@ -121,9 +121,9 @@ namespace Domain {
     
         //Method to call when all rooms are completed
         public void GameComplete () {
-            PrintStickyNote();
             double completescore = inventory.CalculateScore();
             Console.Clear();
+            PrintStickyNote();
             Console.WriteLine("Din totale score er: " + Math.Round(completescore, 1));
             if (completescore<15.5) {
                 Console.WriteLine("Det betyder du er en klima forløber");
