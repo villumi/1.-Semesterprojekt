@@ -47,7 +47,7 @@ namespace Domain {
             GetCurrent().Complete(chosen);
             IncrementRooms();
             PrintStickyNote();
-            if (RoomsCompleted == Space.TotalRooms) {
+            if (RoomsCompleted == rooms.Length) {
                 //Calls the gamecomplete method
                 GameComplete();
             }

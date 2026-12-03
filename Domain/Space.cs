@@ -10,11 +10,8 @@
         private List<Item> items = new List<Item>(); //Attribute to contain all items in any given space
         public IReadOnlyCollection<Item> Items => items;
         private string roomMessage;
-        public static int TotalRooms { get; private set; }
         public Space(string name, RoomData data) : base(name)
         {
-            TotalRooms++;
-        
             roomMessage = data.roomMessage;
         
             foreach (ItemData item in data.items)
