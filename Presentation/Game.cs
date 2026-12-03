@@ -9,6 +9,8 @@ namespace Presentation {
     static Context context = new Context(world.GetEntry(), world.GetRooms());
     
     static void Main (string[] args) {
+        Console.InputEncoding = System.Text.Encoding.UTF8; //Makes sure that text encoding follows UTF8
+        Console.OutputEncoding = System.Text.Encoding.UTF8; //Makes sure that text encoding follows UTF8
         Console.Clear();
         Console.WriteLine("Velkommen til Klima GO-GETTERS!");
         Console.WriteLine("Her er kommandoerne:");
@@ -65,8 +67,8 @@ namespace Presentation {
                 try {
                     context.Transition(parameters[0]);
                     context.PrintStickyNote();
-                } catch (KeyNotFoundException) {
-                    Console.WriteLine("Du kan ikke gå der.");
+                } catch (KeyNotFoundException) { //Should be moved into domain
+                    Console.WriteLine("Du kan ikke gå derhen");
                 }
             } else {
                 Console.WriteLine("Du har ikke færdiggjort rummet endnu");
