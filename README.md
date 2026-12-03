@@ -7,87 +7,123 @@ Læringsspil baseret på World of Zuul
 
 ```mermaid
 classDiagram
-    class Game {
-        -World world
-        -Context context
-        +Main(string[] args)
-        +GetParameters(string[] input)
+    namespace Presentation {
+        class Game {
+            -World world$
+            -Context context$-Main(string[] args)$ void
+            -GetParameters(string[] input)$ string[]
+        }
     }
 
-    class World {
-        -Space entry
-        +World()
-        +GetEntry() Space
+    namespace Domain {
+        class World {
+            -Space entry
+            -Space[] rooms
+            +World()
+            +GetEntry() Space
+            +GetRooms() Space[]
+        }
+
+        class Context {
+            -Space current
+            -bool done
+            +int RoomsCompleted
+            -Inventory inventory
+            -Space[] rooms
+            +Context(Space node, Space[] rooms)
+            +GetCurrent() Space
+            +GetInventory() Inventory
+            +IncrementRooms() void
+            +Transition(string direction) void
+            +RoomComplete(Item chosen) void
+            +PrintStickyNote() void
+            +GameComplete() void
+            +MakeDone() void
+            +IsDone() bool
+        }
+
+        class Node {
+            #string name
+            #Dictionary~string, Node~ edges
+            +Node(string name)
+            +GetName() string
+            +AddEdge(string name, Node node) void
+            +FollowEdge(string direction) Node
+        }
+
+        class Space {
+            -bool haveVisited
+            +bool HaveCompleted
+            -List~Item~ items
+            +IReadOnlyCollection~Item~ Items
+            -string roomMessage
+            +int TotalRooms$
+            +Space(string name, RoomData data)
+            +Welcome() void
+            +Complete(Item choice) void
+            +Complete() void
+            +AddItem(Item item) void
+            +Goodbye() void
+            +FollowEdge(string direction) Space
+            +GetHaveCompleted() bool
+            +GetHaveVisited() bool
+            +FindItem(string name) Item
+            +FindItem(int number) Item
+        }
+
+        class Inventory {
+            -List~Item~ items
+            +Inventory()
+            +AddItemToInventory(Item item) void
+            +GetItems() void
+            +CalculateScore() double
+            +CalculateSavedCO2() double
+        }
+
+        class Item {
+            +string name
+            +string roomName
+            -double pointValue
+            -string itemMessage
+            +string Name
+            +double PointValue
+            +string ItemMessage
+            +Item(string name, double pointValue, string itemMessage)
+        }
     }
 
-    class Context {
-        -Space current
-        -bool done
-        -Inventory inventory
-        -int roomsCompleted
-        +Context(Space node)
-        +GetCurrent() Space
-        +GetInventory() Inventory
-        +IncrementRooms() void
-        +Transition(string direction) void
-        +GameComplete() void
-        +MakeDone() void
-        +IsDone() bool
+    namespace Data {
+        class RoomLoader {
+            +LoadRooms()$ Dictionary~string, RoomData~
+        }
+
+        class RoomData {
+            +string roomMessage
+            +List~ItemData~ items
+        }
+
+        class ItemData {
+            +string option
+            +double pointValue
+            +string itemMessage
+        }
     }
 
-    class Space {
-        -bool haveVisited
-        -bool haveCompleted
-        -HashSet~Item~ items
-        -string roomMessage
-        -int totalRooms
-        +Space(string name)
-        +Welcome() void
-        +Complete() void
-        +AddItem(Item item) void
-        +Goodbye() void
-        +FollowEdge(string direction) Space
-        +GetHaveCompleted() bool
-        +GetHaveVisited() bool
-        +FindItem(string name) Item
-    }
-
-    class Inventory {
-        -List~Item~ items
-        +Inventory()
-        +FetchItem(Item item) void
-        +GetItems() void
-        +CalculateScore() int
-    }
-
-    class Node {
-        #string name
-        #Dictionary~string, Node~ edges
-        +Node(string name)
-        +GetName() string
-        +AddEdge(string name, Node node) void
-        +FollowEdge(string direction) Node
-    }
-
-    class Item {
-        -string name
-        -int pointValue
-        +Name string
-        +PointValue int
-        +Item(string name, int pointValue)
-    }
-
+    Node <|-- Space
     Game --> World
     Game --> Context
     Game --> Space
     Game --> Item
     World --> Space
-    World --> Item
+    World --> RoomLoader
+    World --> RoomData
     Context --> Space
     Context --> Inventory
+    Context --> Item
     Space --> Item
+    Space --> RoomData
+    Space --> ItemData
     Inventory --> Item
-    Space <|-- Node
-
+    RoomLoader --> RoomData
+    RoomData --> ItemData
 ```
-
