@@ -34,7 +34,6 @@ namespace Domain {
         Console.WriteLine("Du er forvirret og går rundt i en cirkel, mens du leder efter '"+direction+"'. Til sidst giver du op. 😩");
         } else {
         Console.Clear();
-        current.Goodbye();
         current = next;
         current.Welcome();
         }

@@ -67,33 +67,17 @@
             }
         }
     
-        //Overloaded method, only necessary for autocomplete
-        public void Complete () {
-            if (!HaveCompleted){ //Guard so a room can only be completed once
-                HaveCompleted = true;
-                Console.WriteLine("Mulige udgange er:");
-                foreach (String exit in edges.Keys) { //Has access to edges.Keys as space is a child class of node
-                Console.WriteLine(" - "+exit);
-                }
-            }
-        }
         
         public void AddItem (Item item) {
             items.Add(item);
         }
         
-        public void Goodbye () {
-        }
         
         public override Space FollowEdge (string direction) {
             return (Space) (base.FollowEdge(direction));
         }
     
         //getters
-        public bool GetHaveCompleted() {
-            return HaveCompleted;
-        }
-    
         public bool GetHaveVisited() {
             return haveVisited;
         }
