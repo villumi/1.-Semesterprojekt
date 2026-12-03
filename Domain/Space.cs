@@ -49,7 +49,16 @@
         public void Complete (Item choice) {
             if (!HaveCompleted){ //Guard so a room can only be completed once
                 HaveCompleted = true;
+                //Check if pointvalue is zero, negative or positive (Currently no positive values)
+                if (choice.PointValue > 0) {
+                     Console.WriteLine("Dit valg forøgede fin udledning med "+choice.PointValue+" kg CO2e");
+                }
+                if (choice.PointValue == 0) {
                 Console.WriteLine("Dit valg sparede "+choice.PointValue+" kg CO2e");
+                }
+                if (choice.PointValue < 0) {
+                    Console.WriteLine("Dit valg sparede "+-choice.PointValue+" kg CO2e");
+                }
                 Console.WriteLine(choice.ItemMessage);
                 Console.WriteLine("Mulige udgange er:");
                 foreach (String exit in edges.Keys) { //Has access to edges.Keys as space is a child class of node
