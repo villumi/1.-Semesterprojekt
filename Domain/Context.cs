@@ -120,6 +120,9 @@ namespace Domain {
     
         //Method to call when all rooms are completed
         public void GameComplete () {
+            Console.WriteLine("\nTryk Enter for at se dit resultat");
+            Console.ReadLine();
+            Console.Clear();
             double completescore = inventory.CalculateScore();
             Console.Clear();
             PrintStickyNote();
