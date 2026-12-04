@@ -132,11 +132,11 @@ namespace Domain {
             } else {
                 Console.WriteLine("Det betyder at du er klima bevidst");
             }
-    
+
+            //How much a percentage of the population could have saved if it acted like the player does
             double savedTons = Math.Round(inventory.CalculateSavedCO2(), 1);
             
             Console.WriteLine();
-            Console.WriteLine("Mængden ");
             Console.WriteLine("Mængden af sparede tons CO2e om året, hvis en procentdel af den danske befolkning gjorde som dig:");
             Console.WriteLine($"Hvis 100% gjorde som dig: {savedTons:N0} tons CO2e");
             Console.WriteLine($"Hvis 50% gjorde som dig: {savedTons*0.5:N0} tons CO2e");

@@ -34,7 +34,7 @@ namespace Domain {
         }
         return total; 
     } 
-    //Method for calculating savings vs average
+    //Method for calculating savings vs average CO2
     public double CalculateSavedCO2() {
         int danishPopulation = 6000000;
         double baseline = 23.3;
