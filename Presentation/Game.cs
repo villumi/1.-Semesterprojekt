@@ -30,10 +30,11 @@ namespace Presentation {
         while (context.IsDone()==false) {
         Console.Write("> ");
         string? line = Console.ReadLine();
-        if (line==null) continue;
+        if (line == null) break;
         line=line.Trim().ToLower();
         // parse line
         string[] elements = line.Split(" ", StringSplitOptions.RemoveEmptyEntries);
+        if (elements.Length == 0) continue;
         string command = elements[0];
         string[] parameters = GetParameters(elements);
         if(int.TryParse(command, out int choice)) {

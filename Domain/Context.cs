@@ -59,7 +59,7 @@ namespace Domain {
             {
                 { rooms[3], "Tag på arbejde" },
                 { rooms[1], "Fiks varmen" },
-                { rooms[2], "Slå grasset" },
+                { rooms[2], "Slå græsset" },
                 { rooms[6], "Køb tøj" },
                 { rooms[5], "Køb madvare" },
                 { rooms[4], "Planlæg Rejse" },
