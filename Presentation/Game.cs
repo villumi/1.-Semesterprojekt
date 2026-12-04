@@ -31,9 +31,9 @@ namespace Presentation {
         Console.Write("> ");
         string? line = Console.ReadLine();
         if (line==null) continue;
-        line=line.ToLower();
+        line=line.Trim().ToLower();
         // parse line
-        string[] elements = line.Split(" ");
+        string[] elements = line.Split(" ", StringSplitOptions.RemoveEmptyEntries);
         string command = elements[0];
         string[] parameters = GetParameters(elements);
         if(int.TryParse(command, out int choice)) {
