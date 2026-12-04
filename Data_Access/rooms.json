@@ -1,6 +1,6 @@
 {
   "Værelse": {
-    "roomMessage": "Du vågner og er sulten. Du går ud til køleskabet og ser rester fra igår.\nDu vil ikke rigtigt spise det til morgenmad, men er det værd at smide ud?\nDu overvejer at lave et nyt måltid, men det betyder at der måske ender endnu flere rester i køleskabet.\n\nBrug tasterne '1' og '2' til at vælge et valg\nHvad vil du gøre?",
+    "roomMessage": "Du vågner og er sulten. Du går ud til køleskabet og ser rester fra i går.\nDu vil ikke rigtigt spise det til morgenmad, men er det værd at smide ud?\nDu overvejer at lave et nyt måltid, men det betyder at der måske ender endnu flere rester i køleskabet.\n\nBrug tasterne '1' og '2' til at vælge et valg\nHvad vil du gøre?",
     "items": [
       {
         "option": "Jeg spiser resterne fra i går og undgår at smide spiselig mad ud.",
@@ -15,7 +15,7 @@
     ]
   },
   "Hjem": {
-    "roomMessage": "Det er en kold efterårsdag, og du sidder på dit værelse.\nDu begynder at fryse og overvejer derfor at skrue op for radiatoren. Opvarmning af boligen kræver energi, \nog selv små ændringer i temperaturen kan have betydning for dit samlede energiforbrug.\nHvad vil du gøre?",
+    "roomMessage": "Det er en kold efterårsdag, og du sidder på dit værelse.\nDu begynder at fryse og overvejer derfor at skrue op for radiatoren. Opvarmning af boligen kræver energi,\nog selv små ændringer i temperaturen kan have betydning for dit samlede energiforbrug.\nHvad vil du gøre?",
     "items": [
       {
         "option": "Jeg tager en ekstra trøje på og beholder den nuværende temperatur.",
@@ -40,12 +40,12 @@
       {
         "option": "Køb en benzindrevet græsslåmaskine",
         "pointValue": 0,
-        "itemMessage": "At bruge en benzindrevet græsslåmaskine udleder cirka den samme mængde forurening som at køre 150km i en bil"
+        "itemMessage": "At bruge en benzindrevet græsslåmaskine udleder cirka den samme mængde forurening som at køre 150 km i en bil"
       }
     ]
   },
   "Indkørsel": {
-    "roomMessage": "Du står i indkørslen og mangler en bil til at kunne komme på arbejde. Valget står mellem en elbil og en brændstofbil.\nDanskere udleder i gennemsnit 1,4 tons CO2e om året for private transportmidler. Det gælder både køb og kørsel.\nHvilket valg er bedst baseret på bilens udledning gennem dets levetid.\n\nHvad vil du købe?",
+    "roomMessage": "Du står i indkørslen og mangler en bil til at kunne komme på arbejde. Valget står mellem en elbil og en brændstofbil.\nDanskere udleder i gennemsnit 1,4 tons CO2e om året for private transportmidler. Det gælder både køb og kørsel.\n\nHvilken bil vil du købe?",
     "items": [
       {
         "option": "En elektrisk bil",
@@ -95,7 +95,7 @@
       {
         "option": "Køb nyt",
         "pointValue": 0,
-        "itemMessage": "En ny t-shirt udleder omkring 2.1kg CO2"
+        "itemMessage": "En ny T-shirt udleder omkring 2,1kg CO2"
       },
       {
         "option": "Ikke køb noget",
@@ -110,7 +110,7 @@
       {
         "option": "Køb vegansk",
         "pointValue": -4.79,
-        "itemMessage": "Ifølge Forbrug.dk er det at blive vegetar det 2. mest effektive tiltag hvis man ønsker at reducere sit CO2 udslip. Det sparer næsten det samme som at erstatte et oliefyr med en varmepumpe."
+        "itemMessage": "Ifølge Forbrug.dk er det at blive vegetar det næstmest effektive tiltag hvis man ønsker at reducere sit CO2 udslip. Det sparer næsten det samme som at erstatte et oliefyr med en varmepumpe."
       },
       {
         "option": "Køb mindre",
@@ -118,7 +118,7 @@
         "itemMessage": " "
       },
       {
-        "option": "Køb organisk",
+        "option": "Køb økologisk",
         "pointValue": -0.14,
         "itemMessage": " "
       },

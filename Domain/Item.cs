@@ -1,4 +1,4 @@
-/* Item class for various interachtable items
+/* Item class for various interactive items
 */
 
 namespace Domain {

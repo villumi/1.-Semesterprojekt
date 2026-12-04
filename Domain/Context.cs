@@ -61,8 +61,8 @@ namespace Domain {
                 { rooms[1], "Fiks varmen" },
                 { rooms[2], "Slå græsset" },
                 { rooms[6], "Køb tøj" },
-                { rooms[5], "Køb madvare" },
-                { rooms[4], "Planlæg Rejse" },
+                { rooms[5], "Køb madvarer" },
+                { rooms[4], "Planlæg rejse" },
                 { rooms[0], "Spis frokost" }
             };
         
@@ -126,13 +126,13 @@ namespace Domain {
             double completescore = inventory.CalculateScore();
             Console.Clear();
             PrintStickyNote();
-            Console.WriteLine("Din totale score er: " + Math.Round(completescore, 1));
+            Console.WriteLine("Din samlede score er: " + Math.Round(completescore, 1));
             if (completescore<15.5) {
                 Console.WriteLine("Det betyder du er en klima forløber");
             } else if (completescore>20) {
                 Console.WriteLine("Det betyder at du er en gennemsnitlig forbruger");
             } else {
-                Console.WriteLine("Det betyder at du er klima bevidst");
+                Console.WriteLine("Det betyder at du er klimabevidst");
             }
 
             //How much a percentage of the population could have saved if it acted like the player does

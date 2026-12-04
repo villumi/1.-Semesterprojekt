@@ -19,7 +19,7 @@ namespace Presentation {
         Console.WriteLine(" - 1, 2, 3   For at tage et valg");
         Console.WriteLine(" - hjælp     Viser denne besked");
         Console.WriteLine("");
-        Console.WriteLine("Tryk 'Enter' for at forsætte");
+        Console.WriteLine("Tryk 'Enter' for at fortsætte");
         while (true){
             Console.ReadLine();
             break;

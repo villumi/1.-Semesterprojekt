@@ -6,7 +6,7 @@
     class Space : Node
     {
         private bool haveVisited;
-        public bool HaveCompleted {get; private set;} //haveCompleted tracks whether the player has made a choice in a space
+        public bool HaveCompleted {get; private set;} //HaveCompleted tracks whether the player has made a choice in a space
         private List<Item> items = new List<Item>(); //Attribute to contain all items in any given space
         public IReadOnlyCollection<Item> Items => items;
         private string roomMessage;
@@ -36,7 +36,7 @@
                 }
                 haveVisited = true;
             } else {
-                Console.WriteLine("- Dette rum er allerade blevet besøgt og der er intet tilbage at se");
+                Console.WriteLine("- Dette rum er allerede blevet besøgt og der er intet tilbage at se");
                 Console.WriteLine();
                 Console.WriteLine("Mulige udgange er:");
                 foreach (String exit in edges.Keys) { //Has access to edges.Keys as space is a child class of node
@@ -51,7 +51,7 @@
                 HaveCompleted = true;
                 //Check if pointvalue is zero, negative or positive (Currently no positive values)
                 if (choice.PointValue > 0) {
-                     Console.WriteLine("Dit valg forøgede fin udledning med "+choice.PointValue+" kg CO2e");
+                     Console.WriteLine("Dit valg forøgede din udledning med "+choice.PointValue+" kg CO2e");
                 }
                 if (choice.PointValue == 0) {
                 Console.WriteLine("Dit valg sparede "+choice.PointValue+" kg CO2e");
