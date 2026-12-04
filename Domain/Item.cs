@@ -3,8 +3,8 @@
 
 namespace Domain {
     public class Item {
-        public string name;
-        public string roomName = ""; //Saves choice by room
+        private string name;
+        private string roomName = ""; //Saves choice by room
         private double pointValue; 
         private string itemMessage;
     
@@ -16,7 +16,7 @@ namespace Domain {
             
         }
         
-        //Get Method (Set method not needed currently)
+        //Getters and setters 
         public string Name {
             get { return name; }
         }
@@ -27,6 +27,11 @@ namespace Domain {
     
         public string ItemMessage {
             get { return itemMessage; }
+        }
+
+        public string RoomName {
+            get { return roomName; }
+             set { roomName = value; }
         }
     }
 }

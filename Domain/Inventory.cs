@@ -3,7 +3,7 @@
 
 namespace Domain {
     public class Inventory {
-    private List<Item> items; //using a List from the collections namespace, use hashset instead? (makes sure you can have no duplicates)
+    private List<Item> items; 
     
         //Constructor
     public Inventory () {
@@ -18,7 +18,7 @@ namespace Domain {
     //prints every item in the list
     public void GetItems() {
         foreach (Item item in this.items) {
-            string line = item.roomName + " : " + item.Name;
+            string line = item.RoomName + " : " + item.Name;
             if (item.PointValue < 0) {
                 line += " (sparede " + (-item.PointValue) + " kg C02e)";
             }

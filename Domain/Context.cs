@@ -41,7 +41,7 @@ namespace Domain {
 
         //Method for completing a room and changing all that needs to be changed in context
         public void RoomComplete(Item chosen) {
-            chosen.roomName = GetCurrent().GetName();
+            chosen.RoomName = GetCurrent().GetName();
             GetInventory().AddItemToInventory(chosen);
             GetCurrent().Complete(chosen);
             IncrementRooms();
