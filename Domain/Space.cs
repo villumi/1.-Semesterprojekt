@@ -10,11 +10,8 @@
         private List<Item> items = new List<Item>(); //Attribute to contain all items in any given space
         public IReadOnlyCollection<Item> Items => items;
         private string roomMessage;
-        public static int TotalRooms { get; private set; }
         public Space(string name, RoomData data) : base(name)
         {
-            TotalRooms++;
-        
             roomMessage = data.roomMessage;
         
             foreach (ItemData item in data.items)
@@ -52,7 +49,16 @@
         public void Complete (Item choice) {
             if (!HaveCompleted){ //Guard so a room can only be completed once
                 HaveCompleted = true;
+                //Check if pointvalue is zero, negative or positive (Currently no positive values)
+                if (choice.PointValue > 0) {
+                     Console.WriteLine("Dit valg forøgede fin udledning med "+choice.PointValue+" kg CO2e");
+                }
+                if (choice.PointValue == 0) {
                 Console.WriteLine("Dit valg sparede "+choice.PointValue+" kg CO2e");
+                }
+                if (choice.PointValue < 0) {
+                    Console.WriteLine("Dit valg sparede "+-choice.PointValue+" kg CO2e");
+                }
                 Console.WriteLine(choice.ItemMessage);
                 Console.WriteLine("Mulige udgange er:");
                 foreach (String exit in edges.Keys) { //Has access to edges.Keys as space is a child class of node
@@ -61,33 +67,17 @@
             }
         }
     
-        //Overloaded method, only necessary for autocomplete
-        public void Complete () {
-            if (!HaveCompleted){ //Guard so a room can only be completed once
-                HaveCompleted = true;
-                Console.WriteLine("Mulige udgange er:");
-                foreach (String exit in edges.Keys) { //Has access to edges.Keys as space is a child class of node
-                Console.WriteLine(" - "+exit);
-                }
-            }
-        }
         
         public void AddItem (Item item) {
             items.Add(item);
         }
         
-        public void Goodbye () {
-        }
         
         public override Space FollowEdge (string direction) {
             return (Space) (base.FollowEdge(direction));
         }
     
         //getters
-        public bool GetHaveCompleted() {
-            return HaveCompleted;
-        }
-    
         public bool GetHaveVisited() {
             return haveVisited;
         }

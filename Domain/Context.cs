@@ -34,20 +34,19 @@ namespace Domain {
         Console.WriteLine("Du er forvirret og går rundt i en cirkel, mens du leder efter '"+direction+"'. Til sidst giver du op. 😩");
         } else {
         Console.Clear();
-        current.Goodbye();
         current = next;
         current.Welcome();
         }
         }
 
-        //
+        //Method for completing a room and changing all that needs to be changed in context
         public void RoomComplete(Item chosen) {
-            chosen.roomName = GetCurrent().GetName();
+            chosen.RoomName = GetCurrent().GetName();
             GetInventory().AddItemToInventory(chosen);
             GetCurrent().Complete(chosen);
             IncrementRooms();
             PrintStickyNote();
-            if (RoomsCompleted == Space.TotalRooms) {
+            if (RoomsCompleted == rooms.Length) {
                 //Calls the gamecomplete method
                 GameComplete();
             }
