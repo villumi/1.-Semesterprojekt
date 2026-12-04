@@ -5,7 +5,7 @@ namespace Data {
       public static Dictionary<string, RoomData> LoadRooms()
           {
               //gets the path to the rooms.json file
-              string path = Path.Combine(AppContext.BaseDirectory,"..", "..", "..","Data_Access","rooms.json");
+              string path = Path.Combine(AppContext.BaseDirectory, "Data_Access", "rooms.json");
 
               //String containing the json file as text
               string json = File.ReadAllText(path);
