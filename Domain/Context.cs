@@ -116,6 +116,7 @@ namespace Domain {
                 Console.Clear();
                 PrintStickyNote();
                 Console.WriteLine("Du udledte i dag: " + Math.Round(completescore, 1) + "kg CO\u2082e");
+                Console.WriteLine();
                 if (completescore<15.5) {
                     Console.WriteLine("Det betyder du er en klima forløber");
                 } else if (completescore>20) {
@@ -123,6 +124,12 @@ namespace Domain {
                 } else {
                     Console.WriteLine("Det betyder at du er klimabevidst");
                 }
+
+                Console.WriteLine();
+                Console.WriteLine("Kategorierne er som følger:");
+                Console.WriteLine("Klimaforløber: Folk som udleder mellem 0 og 15.5 kg CO\u2082e");
+                Console.WriteLine("Klimabevidst: Folk som udleder mellem 15.5 og 20 kg CO\u2082e");
+                Console.WriteLine("Gennemsnitlig forbruger: Folk som udleder mere end 20 kg CO\u2082e");
     
                 //How much a Co2e could have been saved if a percentage of the population acted like the player
                 double savedTons = Math.Round(inventory.CalculateSavedCO2(), 1);
