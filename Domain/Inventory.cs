@@ -18,10 +18,8 @@ namespace Domain {
     //prints every item in the list
     public void GetItems() {
         foreach (Item item in this.items) {
-            string line = item.RoomName + " : " + item.Name;
-            if (item.PointValue < 0) {
-                line += " (sparede " + (-item.PointValue) + " kg C02e)";
-            }
+            string line = item.RoomName + " : " + item.Name
+            line += " (sparede " + (-item.PointValue) + " kg C02e)";
             Console.WriteLine(line);
         }
     }
