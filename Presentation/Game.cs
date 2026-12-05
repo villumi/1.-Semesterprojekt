@@ -93,8 +93,6 @@ namespace Presentation {
             }
             }
         }
-    
-        //Console.WriteLine("Game Over 😥");
     }
     
     private static string[] GetParameters (string[] input) {
