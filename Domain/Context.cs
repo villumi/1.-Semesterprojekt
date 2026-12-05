@@ -19,12 +19,12 @@ namespace Domain {
         public void Transition (string direction) {
             Space next = current.FollowEdge(direction);
             if (next==null) {
-            Console.WriteLine("Du er forvirret og går rundt i en cirkel, mens du leder efter '"+direction+"'. Til sidst giver du op. 😩");
+                Console.WriteLine("Du er forvirret og går rundt i en cirkel, mens du leder efter '"+direction+"'. Til sidst giver du op. 😩");
             } else {
-            Console.Clear();
-            current = next;
-            current.Welcome();
-            }
+                Console.Clear();
+                current = next;
+                current.Welcome();
+                }
             }
     
             //Method for completing a room and changing all that needs to be changed in context
@@ -156,7 +156,6 @@ namespace Domain {
                 return done;
             }
         
-    
         //Method for incrementing rooms
         public void IncrementRooms() {
             RoomsCompleted++;
