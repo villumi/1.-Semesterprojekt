@@ -42,7 +42,7 @@ namespace Domain {
             }
         
 
-            //Method for printing sticky note containing a to-do list
+            //Method for printing sticky note containing to-do list
             public void PrintStickyNote()
             {
                 Dictionary<Space, string> stickyNoteItems = new()
@@ -125,7 +125,7 @@ namespace Domain {
                     Console.WriteLine("Det betyder at du er klimabevidst");
                 }
     
-                //How much a percentage of the population could have saved if it acted like the player does
+                //How much a Co2e could have been saved if a percentage of the population acted like the player
                 double savedTons = Math.Round(inventory.CalculateSavedCO2(), 1);
                 
                 Console.WriteLine();
@@ -139,8 +139,6 @@ namespace Domain {
                 Console.WriteLine();
                 done = true;
             }
-    
-    
         
         //Getters and setters
         public Space GetCurrent() {
@@ -158,10 +156,10 @@ namespace Domain {
         public bool IsDone () {
             return done;
         }
+    }
 
-        //Increment roomsCompleted
-        public void IncrementRooms() {
-            RoomsCompleted++;
-        }
+    //Method for incrementing rooms
+    public void IncrementRooms() {
+        RoomsCompleted++;
     }
 }
