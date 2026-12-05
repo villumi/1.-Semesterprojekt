@@ -2,12 +2,15 @@ using Data;
 
 namespace Domain {
     class World {
-    Space entry;
-    private Space[] rooms;
+        private Space entry; //Players start position
+        private Space[] rooms; //Array containing all rooms
     
     
         public World() {
-            Dictionary<string, RoomData> roomData = RoomLoader.LoadRooms();
+            //Loads the room data from the JSON file into a dictionary, using each room's name as its key
+            Dictionary<string, RoomData> roomData = RoomLoader.LoadRooms(); 
+
+            //Creating specific rooms
             Space room = new Space("Værelse",roomData["Værelse"]);
             Space home = new Space("Hjem", roomData["Hjem"]);
             Space garden = new Space("Have", roomData["Have"]);
@@ -15,7 +18,8 @@ namespace Domain {
             Space workplace = new Space("Arbejde", roomData["Arbejde"]);
             Space supermarket = new Space("Supermarked", roomData["Supermarked"]);
             Space shopping = new Space("Butik", roomData["Butik"]);
-        
+
+            //Connecting rooms
             room.AddEdge("hjem", home);
             home.AddEdge("værelse", room);
             home.AddEdge("indkørsel", driveway);
@@ -33,7 +37,7 @@ namespace Domain {
             supermarket.AddEdge("indkørsel", driveway);
             supermarket.AddEdge("butik", shopping);
         
-            this.entry = room;
+            this.entry = room; //sets entry to room
         
         // Store all rooms in the array
         rooms = new Space[]
@@ -48,7 +52,8 @@ namespace Domain {
         };
         
         }
-    
+
+        //Getters 
         public Space GetEntry() {
             return entry;
         }

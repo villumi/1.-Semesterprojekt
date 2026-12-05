@@ -42,6 +42,6 @@ namespace Domain {
         double savingsForAll = 365*savedCO2 * danishPopulation;
         double savedTons = savingsForAll/1000;
         return savedTons;
-    }
+        }
     }
 }

@@ -3,10 +3,10 @@
 
 namespace Domain {
     public class Item {
-        private string name;
+        private string name; //Name of the item
         private string roomName = ""; //Saves choice by room
-        private double pointValue; 
-        private string itemMessage;
+        private double pointValue; //Value correlating to score/Co2
+        private string itemMessage; //Message informing the player about their choice
     
         //Constructor
         public Item (string name, double pointValue, string itemMessage) {

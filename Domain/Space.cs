@@ -5,11 +5,13 @@
  namespace Domain {
     class Space : Node
     {
-        private bool haveVisited;
+        private bool haveVisited; //Tracks whether a space has been visited
         public bool HaveCompleted {get; private set;} //HaveCompleted tracks whether the player has made a choice in a space
         private List<Item> items = new List<Item>(); //Attribute to contain all items in any given space
-        public IReadOnlyCollection<Item> Items => items;
-        private string roomMessage;
+        public IReadOnlyCollection<Item> Items => items; //A list of items that can only be read
+        private string roomMessage; //Message for each room
+
+        //Constructor
         public Space(string name, RoomData data) : base(name)
         {
             roomMessage = data.roomMessage;
@@ -20,7 +22,8 @@
             }
             
         }
-        
+
+        //Welcome method
         public void Welcome () {
             Console.WriteLine("Du er nu ved: "+name);
             if (!haveVisited)
@@ -67,12 +70,13 @@
             }
         }
     
-        
+
+        //Mehtod for adding an item to inventory/items
         public void AddItem (Item item) {
             items.Add(item);
         }
         
-        
+        //Method for following edge/changing position
         public override Space FollowEdge (string direction) {
             return (Space) (base.FollowEdge(direction));
         }
@@ -91,6 +95,8 @@
             }
             return null;
         }
+
+        //Returns a specific item given its position in the list
         public Item? FindItem(int number)
         {
             if (number < 1 || number > items.Count)
