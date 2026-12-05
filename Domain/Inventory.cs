@@ -20,7 +20,7 @@ namespace Domain {
         foreach (Item item in this.items) {
             string line = item.RoomName + " : " + item.Name;
             if (item.PointValue < 0) {
-                line += " (sparede " + (-item.PointValue) + " kg C02e)";
+                line += " (sparede " + (-item.PointValue) + " kg CO\u2082e)";
             }
             Console.WriteLine(line);
         }

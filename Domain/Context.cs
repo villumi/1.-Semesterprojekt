@@ -115,7 +115,7 @@ namespace Domain {
                 double completescore = inventory.CalculateScore();
                 Console.Clear();
                 PrintStickyNote();
-                Console.WriteLine("Du udledte i dag: " + Math.Round(completescore, 1));
+                Console.WriteLine("Du udledte i dag: " + Math.Round(completescore, 1) + "kg CO\u2082e");
                 if (completescore<15.5) {
                     Console.WriteLine("Det betyder du er en klima forløber");
                 } else if (completescore>20) {
@@ -128,10 +128,10 @@ namespace Domain {
                 double savedTons = Math.Round(inventory.CalculateSavedCO2(), 1);
                 
                 Console.WriteLine();
-                Console.WriteLine("Mængden af sparede tons CO2e om året, hvis en procentdel af den danske befolkning gjorde som dig:");
-                Console.WriteLine($"Hvis 100% gjorde som dig: {savedTons:N0} tons CO2e");
-                Console.WriteLine($"Hvis 50% gjorde som dig: {savedTons*0.5:N0} tons CO2e");
-                Console.WriteLine($"Hvis 20% gjorde som dig: {savedTons*0.20:N0} tons CO2e");
+                Console.WriteLine("Mængden af sparede tons CO\u2082e om året, hvis en procentdel af den danske befolkning gjorde som dig:");
+                Console.WriteLine($"Hvis 100% gjorde som dig: {savedTons:N0} tons CO\u2082e");
+                Console.WriteLine($"Hvis 50% gjorde som dig: {savedTons*0.5:N0} tons CO\u2082e");
+                Console.WriteLine($"Hvis 20% gjorde som dig: {savedTons*0.20:N0} tons CO\u2082e");
                 Console.WriteLine();
                 Console.WriteLine("En opsummering af dine valg:");
                 inventory.GetItems();

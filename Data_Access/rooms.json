@@ -5,7 +5,7 @@
       {
         "option": "Jeg spiser resterne fra i går og undgår at smide spiselig mad ud.",
         "pointValue": -0.493,
-        "itemMessage": "Madspild i Danmark udleder hvert år 2 mio. ton CO2. Det svarer til 3,4% af Danmarks samlede CO2-udledninger."
+        "itemMessage": "Madspild i Danmark udleder hvert år 2 mio. ton CO\u2082. Det svarer til 3,4% af Danmarks samlede CO\u2082-udledninger."
       },
       {
         "option": "Jeg smider resterne ud og laver noget nyt.",
@@ -35,7 +35,7 @@
       {
         "option": "Køb en elektrisk græsslåmaskine",
         "pointValue": -0.114,
-        "itemMessage": "En elektrisk græsslåmaskine bruger omkring 70% mindre CO2 end en på benzin"
+        "itemMessage": "En elektrisk græsslåmaskine bruger omkring 70% mindre CO\u2082 end en på benzin"
       },
       {
         "option": "Køb en benzindrevet græsslåmaskine",
@@ -45,12 +45,12 @@
     ]
   },
   "Indkørsel": {
-    "roomMessage": "Du står i indkørslen og mangler en bil til at kunne komme på arbejde. Valget står mellem en elbil og en brændstofbil.\nDanskere udleder i gennemsnit 1,4 tons CO2e om året for private transportmidler. Det gælder både køb og kørsel.\n\nHvilken bil vil du købe?",
+    "roomMessage": "Du står i indkørslen og mangler en bil til at kunne komme på arbejde. Valget står mellem en elbil og en brændstofbil.\nDanskere udleder i gennemsnit 1,4 tons CO\u2082e om året for private transportmidler. Det gælder både køb og kørsel.\n\nHvilken bil vil du købe?",
     "items": [
       {
         "option": "En elektrisk bil",
         "pointValue": -2.99,
-        "itemMessage": "En elbil udleder omkring 73% mindre CO2e i sin livstid end en forbrændings bil"
+        "itemMessage": "En elbil udleder omkring 73% mindre CO\u2082e i sin livstid end en forbrændings bil"
       },
       {
         "option": "En benzin bil",
@@ -65,22 +65,22 @@
       {
         "option": "Bil",
         "pointValue": -0.26,
-        "itemMessage": "Omkring 12% af gennemsnitsdanskerens CO2 udledning kommer fra rejser. Størstedelen af udledningen kommer fra den transportform man vælger at bruge."
+        "itemMessage": "Omkring 12% af gennemsnitsdanskerens CO\u2082 udledning kommer fra rejser. Størstedelen af udledningen kommer fra den transportform man vælger at bruge."
       },
       {
         "option": "Elektrisk bil",
         "pointValue": -0.4,
-        "itemMessage": "Omkring 12% af gennemsnitsdanskerens CO2 udledning kommer fra rejser. Størstedelen af udledningen kommer fra den transportform man vælger at bruge."
+        "itemMessage": "Omkring 12% af gennemsnitsdanskerens CO\u2082 udledning kommer fra rejser. Størstedelen af udledningen kommer fra den transportform man vælger at bruge."
       },
       {
         "option": "Tog",
         "pointValue": -0.46,
-        "itemMessage": "Omkring 12% af gennemsnitsdanskerens CO2 udledning kommer fra rejser. Størstedelen af udledningen kommer fra den transportform man vælger at bruge."
+        "itemMessage": "Omkring 12% af gennemsnitsdanskerens CO\u2082 udledning kommer fra rejser. Størstedelen af udledningen kommer fra den transportform man vælger at bruge."
       },
       {
         "option": "Flyver",
         "pointValue": 0,
-        "itemMessage": "Omkring 12% af gennemsnitsdanskerens CO2 udledning kommer fra rejser. Størstedelen af udledningen kommer fra den transportform man vælger at bruge."
+        "itemMessage": "Omkring 12% af gennemsnitsdanskerens CO\u2082 udledning kommer fra rejser. Størstedelen af udledningen kommer fra den transportform man vælger at bruge."
       }
     ]
   },
@@ -95,7 +95,7 @@
       {
         "option": "Køb nyt",
         "pointValue": 0,
-        "itemMessage": "En ny T-shirt udleder omkring 2,1kg CO2"
+        "itemMessage": "En ny T-shirt udleder omkring 2,1kg CO\u2082"
       },
       {
         "option": "Ikke køb noget",
@@ -105,12 +105,12 @@
     ]
   },
   "Supermarked": {
-    "roomMessage": "Det er tid til at handle ind. Dine valg i supermarkedet er en af de største måder, du kan reducere dit CO₂-aftryk på.\n\nHvordan handler du i dag?",
+    "roomMessage": "Det er tid til at handle ind. Dine valg i supermarkedet er en af de største måder, du kan reducere dit CO\u2082-aftryk på.\n\nHvordan handler du i dag?",
     "items": [
       {
         "option": "Køb vegetarisk",
         "pointValue": -4.79,
-        "itemMessage": "Ifølge Forbrug.dk er det at blive vegetar det næstmest effektive tiltag hvis man ønsker at reducere sit CO2 udslip. Det sparer næsten det samme som at erstatte et oliefyr med en varmepumpe."
+        "itemMessage": "Ifølge Forbrug.dk er det at blive vegetar det næstmest effektive tiltag hvis man ønsker at reducere sit CO\u2082 udslip. Det sparer næsten det samme som at erstatte et oliefyr med en varmepumpe."
       },
       {
         "option": "Køb mindre",

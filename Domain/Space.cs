@@ -54,13 +54,13 @@
                 HaveCompleted = true;
                 //Check if pointvalue is zero, negative or positive (Currently no positive values)
                 if (choice.PointValue > 0) {
-                     Console.WriteLine("Dit valg forøgede din udledning med "+choice.PointValue+" kg CO2e");
+                     Console.WriteLine("Dit valg forøgede din udledning med "+choice.PointValue+" kg CO\u2082e");
                 }
                 if (choice.PointValue == 0) {
-                Console.WriteLine("Dit valg sparede "+choice.PointValue+" kg CO2e");
+                Console.WriteLine("Dit valg sparede "+choice.PointValue+" kg CO\u2082e");
                 }
                 if (choice.PointValue < 0) {
-                    Console.WriteLine("Dit valg sparede "+-choice.PointValue+" kg CO2e");
+                    Console.WriteLine("Dit valg sparede "+-choice.PointValue+" kg CO\u2082e");
                 }
                 Console.WriteLine(choice.ItemMessage);
                 Console.WriteLine("Mulige udgange er:");
