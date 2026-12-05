@@ -105,10 +105,10 @@
     ]
   },
   "Supermarked": {
-    "roomMessage": "Det er tid til at handle ind. Dine valg i supermarkedet er en af de største måder, du kan reducere dit CO₂-aftryk på. Derfor har du besluttet dig for at handle lidt anderledes i dag.\n\nHvordan har dine indkøb ændret sig?",
+    "roomMessage": "Det er tid til at handle ind. Dine valg i supermarkedet er en af de største måder, du kan reducere dit CO₂-aftryk på.\n\nHvordan handler du i dag?",
     "items": [
       {
-        "option": "Køb vegansk",
+        "option": "Køb vegetarisk",
         "pointValue": -4.79,
         "itemMessage": "Ifølge Forbrug.dk er det at blive vegetar det næstmest effektive tiltag hvis man ønsker at reducere sit CO2 udslip. Det sparer næsten det samme som at erstatte et oliefyr med en varmepumpe."
       },
@@ -123,7 +123,7 @@
         "itemMessage": " "
       },
       {
-        "option": "Forbliv uændret",
+        "option": "Jeg køber ind som jeg plejer",
         "pointValue": 0,
         "itemMessage": " "
       }

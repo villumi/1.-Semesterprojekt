@@ -126,7 +126,7 @@ namespace Domain {
             double completescore = inventory.CalculateScore();
             Console.Clear();
             PrintStickyNote();
-            Console.WriteLine("Din samlede score er: " + Math.Round(completescore, 1));
+            Console.WriteLine("Du udledte i dag: " + Math.Round(completescore, 1));
             if (completescore<15.5) {
                 Console.WriteLine("Det betyder du er en klima forløber");
             } else if (completescore>20) {
