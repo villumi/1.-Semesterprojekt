@@ -15,7 +15,6 @@ namespace Domain {
             this.rooms = rooms;
         }
         
-        
         //Transition between rooms
         public void Transition (string direction) {
             Space next = current.FollowEdge(direction);
@@ -116,7 +115,7 @@ namespace Domain {
                 double completescore = inventory.CalculateScore();
                 Console.Clear();
                 PrintStickyNote();
-                Console.WriteLine("Din samlede score er: " + Math.Round(completescore, 1));
+                Console.WriteLine("Du udledte i dag: " + Math.Round(completescore, 1));
                 if (completescore<15.5) {
                     Console.WriteLine("Det betyder du er en klima forløber");
                 } else if (completescore>20) {
@@ -140,26 +139,27 @@ namespace Domain {
                 done = true;
             }
         
-        //Getters and setters
-        public Space GetCurrent() {
-            return current;
-        }
+            //Getters and setters
+            public Space GetCurrent() {
+                return current;
+            }
+            
+            public Inventory GetInventory() {
+                return inventory;
+            }    
+            
+            public void MakeDone () {
+                done = true;
+            }
+            
+            public bool IsDone () {
+                return done;
+            }
         
-        public Inventory GetInventory() {
-            return inventory;
-        }    
-        
-        public void MakeDone () {
-            done = true;
+    
+        //Method for incrementing rooms
+        public void IncrementRooms() {
+            RoomsCompleted++;
         }
-        
-        public bool IsDone () {
-            return done;
-        }
-    }
-
-    //Method for incrementing rooms
-    public void IncrementRooms() {
-        RoomsCompleted++;
     }
 }
