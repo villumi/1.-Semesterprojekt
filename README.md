@@ -5,6 +5,7 @@ Læringsspil baseret på World of Zuul
 ### UML Diagram
 
 
+
 ```mermaid
 classDiagram
     namespace Presentation {
@@ -31,15 +32,15 @@ classDiagram
             -Inventory inventory
             -Space[] rooms
             +Context(Space node, Space[] rooms)
-            +GetCurrent() Space
-            +GetInventory() Inventory
-            +IncrementRooms() void
             +Transition(string direction) void
             +RoomComplete(Item chosen) void
             +PrintStickyNote() void
             +GameComplete() void
+            +GetCurrent() Space
+            +GetInventory() Inventory
             +MakeDone() void
             +IsDone() bool
+            +IncrementRooms() void
         }
 
         class Node {
@@ -57,15 +58,11 @@ classDiagram
             -List~Item~ items
             +IReadOnlyCollection~Item~ Items
             -string roomMessage
-            +int TotalRooms$
             +Space(string name, RoomData data)
             +Welcome() void
             +Complete(Item choice) void
-            +Complete() void
             +AddItem(Item item) void
-            +Goodbye() void
             +FollowEdge(string direction) Space
-            +GetHaveCompleted() bool
             +GetHaveVisited() bool
             +FindItem(string name) Item
             +FindItem(int number) Item
@@ -81,13 +78,14 @@ classDiagram
         }
 
         class Item {
-            +string name
-            +string roomName
+            -string name
+            -string roomName
             -double pointValue
             -string itemMessage
             +string Name
             +double PointValue
             +string ItemMessage
+            +string RoomName
             +Item(string name, double pointValue, string itemMessage)
         }
     }
@@ -127,3 +125,4 @@ classDiagram
     RoomLoader --> RoomData
     RoomData --> ItemData
 ```
+
