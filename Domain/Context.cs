@@ -46,7 +46,7 @@ namespace Domain {
             {
                 Dictionary<Space, string> stickyNoteItems = new()
                 {
-                    { rooms[3], "Tag på arbejde" },
+                    { rooms[3], "Køb bil" },
                     { rooms[1], "Fiks varmen" },
                     { rooms[2], "Slå græsset" },
                     { rooms[6], "Køb tøj" },
@@ -141,7 +141,7 @@ namespace Domain {
                 Console.WriteLine($"Hvis 20% gjorde som dig: {savedTons*0.20:N0} tons CO\u2082e");
                 Console.WriteLine();
                 Console.WriteLine("En opsummering af dine valg:");
-                inventory.GetItems();
+                inventory.PrintItems();
                 Console.WriteLine();
                 done = true;
             }

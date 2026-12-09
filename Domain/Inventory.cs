@@ -16,7 +16,7 @@ namespace Domain {
     }
     
     //prints every item in the list
-    public void GetItems() {
+    public void PrintItems() {
         foreach (Item item in this.items) {
             string line = item.RoomName + " : " + item.Name;
             if (item.PointValue < 0) {
