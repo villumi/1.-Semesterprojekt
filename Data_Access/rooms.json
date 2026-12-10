@@ -20,12 +20,12 @@
       {
         "option": "Jeg tager en ekstra trøje på og beholder den nuværende temperatur.",
         "pointValue": -2.59,
-        "itemMessage": "Ved at sænke temperaturen med 1 grad sparer man omkring 5% på ens energiforbrug"
+        "itemMessage": "Ved at sænke temperaturen med 1 grad sparer man omkring 5% på ens energiforbrug på opvarmning"
       },
       {
         "option": "Jeg skruer op for varmen",
         "pointValue": 0,
-        "itemMessage": "Ved 1 grads stigning i temperatur stiger forbrug med omkring 5%"
+        "itemMessage": "Ved 1 grads stigning i temperatur stiger energiforbruget på opvarmning med omkring 5%"
       }
     ]
   },
