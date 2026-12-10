@@ -88,17 +88,17 @@
     "roomMessage": "Du synes, at du mangler noget nyt tøj, men på dette tidspunkt er du blevet lidt mere miljøbevidst. \nDu går ind i en genbrugsbutik på udkig efter nogle nye T-shirts, men udvalget er ikke lige så stort, som du er vant til på internettet. \nDu kan måske finde omkring 30 % af det, du mangler, i genbrugsbutikken.\n\nHvad gør du?",
     "items": [
       {
-        "option": "Køb brugt",
+        "option": "Køb 30% brugt og resten nyt",
         "pointValue": -0.14,
         "itemMessage": "Genbrugstøj udleder stadig noget grundet transport og håndtering"
       },
       {
-        "option": "Køb nyt",
+        "option": "Køb alt fra nyt",
         "pointValue": 0,
         "itemMessage": "En ny T-shirt udleder omkring 2,1kg CO\u2082"
       },
       {
-        "option": "Ikke køb noget",
+        "option": "Køb ikke noget. Brug dit gamle tøj lidt længere",
         "pointValue": -0.96,
         "itemMessage": " "
       }
