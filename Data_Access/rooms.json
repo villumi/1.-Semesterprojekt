@@ -60,7 +60,7 @@
     ]
   },
   "Arbejde": {
-    "roomMessage": "Du taler med en af dine kollegaer om en rejse, som de for nylig har været på. De tog til Wien med hele familien. Du bliver så inspireret, at du beslutter dig for selv at bestille en rejse.\n\nOmkring 12 % af de gennemsnitlige CO₂-udledninger stammer fra ferier. Det er især transporten til og fra destinationerne, der udleder store mængder CO₂.\n\nHvilket transportmiddel vælger du?",
+    "roomMessage": "Du taler med en af dine kollegaer om en rejse, som de for nylig har været på. De tog til Wien med hele familien. \nDu bliver så inspireret, at du beslutter dig for selv at bestille en rejse.\n\nOmkring 12 % af de gennemsnitlige CO₂-udledninger stammer fra ferier. Det er især transporten til og fra destinationerne, der udleder store mængder CO₂.\n\nHvilket transportmiddel vælger du til din ferie?",
     "items": [
       {
         "option": "Bil",
@@ -85,7 +85,7 @@
     ]
   },
   "Butik": {
-    "roomMessage": "Du synes, at du mangler noget nyt tøj, men på dette tidspunkt er du blevet lidt mere miljøbevidst. Du går ind i en genbrugsbutik på udkig efter nogle nye T-shirts, men udvalget er ikke lige så stort, som du er vant til på internettet. Du kan måske finde omkring 30 % af det, du mangler, i genbrugsbutikken.\n\nHvad gør du?",
+    "roomMessage": "Du synes, at du mangler noget nyt tøj, men på dette tidspunkt er du blevet lidt mere miljøbevidst. \nDu går ind i en genbrugsbutik på udkig efter nogle nye T-shirts, men udvalget er ikke lige så stort, som du er vant til på internettet. \nDu kan måske finde omkring 30 % af det, du mangler, i genbrugsbutikken.\n\nHvad gør du?",
     "items": [
       {
         "option": "Køb brugt",
@@ -110,7 +110,7 @@
       {
         "option": "Køb vegetarisk",
         "pointValue": -4.79,
-        "itemMessage": "Ifølge Forbrug.dk er det at blive vegetar det næstmest effektive tiltag hvis man ønsker at reducere sit CO\u2082 udslip. Det sparer næsten det samme som at erstatte et oliefyr med en varmepumpe."
+        "itemMessage": "Ifølge Forbrug.dk er det at blive vegetar det næstmest effektive tiltag hvis man ønsker at reducere sit CO\u2082 udslip. \nDet sparer næsten det samme som at erstatte et oliefyr med en varmepumpe."
       },
       {
         "option": "Køb mindre",
