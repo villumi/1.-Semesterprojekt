@@ -23,8 +23,14 @@ namespace Presentation {
         Console.WriteLine("");
         Console.WriteLine("Tryk 'Enter' for at fortsætte");
 
-        //Waits for input before continuing
-        Console.ReadLine();
+        //Waits for player to input "Enter" to start the game and confirming having read the guidelines
+        while (true) {
+            string? input = Console.ReadLine();
+            if (input == null) return;
+            if (input == "") break;
+
+            Console.WriteLine("Tryk 'Enter' for at fortsætte");
+        }
         
         //Displays welcome message of current room and prints To-do list
         context.GetCurrent().Welcome();
