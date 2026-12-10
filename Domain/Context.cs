@@ -115,7 +115,7 @@ namespace Domain {
                 double completescore = inventory.CalculateScore();
                 Console.Clear();
                 PrintStickyNote();
-                Console.WriteLine("Du udledte i dag: " + Math.Round(completescore, 1) + "kg CO\u2082e");
+                Console.WriteLine("Du udledte i dag: " + Math.Round(completescore, 1) + "kg CO\u2082e." + "Gennemsnitsdanskeren udleder omkring 23.3kg CO\u2082e");
                 Console.WriteLine();
                 if (completescore<15.5) {
                     Console.WriteLine("Det betyder du er en klima forløber");
