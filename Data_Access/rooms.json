@@ -60,27 +60,27 @@
     ]
   },
   "Arbejde": {
-    "roomMessage": "Du taler med en af dine kollegaer om en rejse, som de for nylig har været på. De tog til Wien med hele familien. \nDu bliver så inspireret, at du beslutter dig for selv at bestille en rejse.\n\nOmkring 12 % af de gennemsnitlige CO₂-udledninger stammer fra ferier. Det er især transporten til og fra destinationerne, der udleder store mængder CO₂.\n\nHvilket transportmiddel vælger du til din ferie?",
+    "roomMessage": "Du taler med en af dine kollegaer om en rejse, som de for nylig har været på. De tog til Wien med hele familien. \nDu bliver så inspireret, at du beslutter dig for selv at bestille en rejse.\n\nOmkring 12 % af de gennemsnitlige CO₂-udledninger stammer fra ferier. Det er især transporten til og fra destinationerne, der udleder store mængder CO₂.\n\nHvilket transportmiddel vælger du, til at komme til din destination?",
     "items": [
       {
         "option": "Bil",
         "pointValue": -0.26,
-        "itemMessage": "Omkring 12% af gennemsnitsdanskerens CO\u2082 udledning kommer fra rejser. Størstedelen af udledningen kommer fra den transportform man vælger at bruge."
+        "itemMessage": "En bil med en almidelig forbrændingsmotor er en af de mest almindelige transportmidler til at komme på ferie og er et mere klimabevidst valg end at tage flyet."
       },
       {
         "option": "Elektrisk bil",
         "pointValue": -0.4,
-        "itemMessage": "Omkring 12% af gennemsnitsdanskerens CO\u2082 udledning kommer fra rejser. Størstedelen af udledningen kommer fra den transportform man vælger at bruge."
+        "itemMessage": "En elektrisk bil udleder mindre CO\u2082 end en amlindelig forbrændingsmotor."
       },
       {
         "option": "Tog",
         "pointValue": -0.46,
-        "itemMessage": "Omkring 12% af gennemsnitsdanskerens CO\u2082 udledning kommer fra rejser. Størstedelen af udledningen kommer fra den transportform man vælger at bruge."
+        "itemMessage": "Tog er pr. km det transportmiddel som udleder mindst CO\u2082."
       },
       {
         "option": "Flyver",
         "pointValue": 0,
-        "itemMessage": "Omkring 12% af gennemsnitsdanskerens CO\u2082 udledning kommer fra rejser. Størstedelen af udledningen kommer fra den transportform man vælger at bruge."
+        "itemMessage": "Flyrejser er en af de transportformer som udleder aller mest CO\u2082 pr km."
       }
     ]
   },

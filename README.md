@@ -1,6 +1,9 @@
 # 1.-Semesterprojekt
 Læringsspil baseret på World of Zuul
 
+## Program specifikation
+
+Spilleren starter i sit hjem, herfra bevæger spilleren sig igennem en dagligdag ved at gå fra lokation til lokation. Ved hver given lokation bliver spilleren præsenteret med et valg, hvert valg har en effekt på spillerens klimaaftryk. Spilleren bliver informeret om denne effekt efter hvert valg. Bevægelse og valg foregår via skriftligt kommando input. Programmet læser spillerens kommandoer og holder styr på hvilke valg spilleren har taget, samt hvor de har været. Når alle valg er taget, slutter spillet og spilleren for at vide hvad deres endelige score er.
 
 ### UML Diagram
 
